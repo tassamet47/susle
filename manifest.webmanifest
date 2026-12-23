@@ -1,0 +1,16 @@
+{
+  "name": "Süsle · Sevdiğine Süsleme Yap",
+  "short_name": "Süsle",
+  "description": "Annene, babana, sevgiline, arkadaşına özel bir süsleme yap; video, resim ya da hediye linki olarak gönder.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF4EC",
+  "theme_color": "#FFF4EC",
+  "lang": "tr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
