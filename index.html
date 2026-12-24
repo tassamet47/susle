@@ -486,7 +486,7 @@ function home(){const now=new Date(),sp=specials(now),bd=bdays(now);
     ...sp.slice(0,2).map(e=>`<button class="seas" onclick="go('#yeni/${e.k}')"><i>${e.i}</i><div><b>${e.n} ${inTxt(e.in)}</b><small>${e.k==='yilbasi'?'Sevdiklerine yeni yıl süslemesi gönder':'Ona özel bir süsleme hazırla'}</small></div><span class="go">Süsle</span></button>`)].slice(0,3).join('');
   $('#app').innerHTML=`<div class="wrap">
   <div class="top"><img src="icon-192.png" alt=""><b>Süsle</b></div>
-  <section class="hero"><h1>Sevdiğin birini <em>süsle.</em></h1><p>Annen, baban, sevgilin, kardeşin, arkadaşın… Ona özel bir süsleme yap; video, resim ya da hediye linki olarak gönder.</p>
+  <section class="hero"><div data-3d="hediye" style="height:180px;margin:-16px 0 4px"></div><h1>Sevdiğin birini <em>süsle.</em></h1><p>Annen, baban, sevgilin, kardeşin, arkadaşın… Ona özel bir süsleme yap; video, resim ya da hediye linki olarak gönder.</p>
   <button class="btn" onclick="go('#yeni')">🎀 Süslemeye başla</button>
   <svg class="deco" style="right:-14px;top:14px;width:108px" viewBox="-110 -110 220 220"><path d="M0 83C-115 5-87-87 0-38C87-87 115 5 0 83Z" fill="#E8475F" transform="rotate(12)"/></svg>
   <svg class="deco" style="right:72px;bottom:-12px;width:62px" viewBox="-100 -100 200 200"><path d="M0-96L26-36L92-30L42 14L56 78L0 44L-56 78L-42 14L-92-30L-26-36Z" fill="#F4B740" transform="rotate(-14)"/></svg>
@@ -920,5 +920,6 @@ a[href*="shopier.com"].hg1x-bare{display:inline-flex;align-items:center;gap:.35e
 </script>
 <!-- HG1X:end -->
 <script>/* Ziyaret sayacı */(function(){try{var k='susle',d=new Date().toISOString().slice(0,10),m='hg1v:'+k;if(localStorage.getItem(m)===d)return;localStorage.setItem(m,d);fetch('https://abacus.jasoncameron.dev/hit/hergun1proje/'+k,{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+<script src="/hergun1proje/3d.js?v=1" defer></script>
 </body>
 </html>
